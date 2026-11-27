@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cora-evaluation-tools"
+version = "0.1.0"
+description = "Model-agnostic evaluation utilities for CORA prediction exports"
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib>=3.7",
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[project.scripts]
+cora-audit = "cora_eval.cli.audit_predictions:main"
+cora-evaluate = "cora_eval.cli.evaluate_predictions:main"
+cora-evaluate-temporal = "cora_eval.cli.evaluate_temporal:main"
+cora-evaluate-counterfactuals = "cora_eval.cli.evaluate_counterfactuals:main"
+cora-evaluate-response = "cora_eval.cli.evaluate_response_fidelity:main"
+cora-paired-bootstrap = "cora_eval.cli.paired_bootstrap:main"
+cora-plot-timeline = "cora_eval.cli.plot_risk_timeline:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cora_eval*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

@@ -1,0 +1,381 @@
+[
+  {
+    "file": "reference/experiments/daadx_resnet_e2e_20261103_v1/models.py",
+    "source_sha256": "9a332c991d168bdd4d1478470352bee4133b06e62047dd1acb3db323aa89a90e",
+    "export_sha256": "439b4b286e6d24cbccf3e83bdde1a76129cbe4f3b6f66e634073a183b28233d3",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_resnet_e2e_20261103_v1/run.py",
+    "source_sha256": "afe4a2af68ff1998b13ba175c18733f22953a7616091afa1e34c75badc783289",
+    "export_sha256": "afe4a2af68ff1998b13ba175c18733f22953a7616091afa1e34c75badc783289",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_resnet_e2e_20261103_v1/scope.py",
+    "source_sha256": "895c13ef5e894d1b1a6a5a5bbf32a7f776c70f20ea370cc4fcb89508250bfaf1",
+    "export_sha256": "f1b8d16046cb704f2f7aa2205bf87677d46c7b0fd9aa801f36418cbcf7e5ac09",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_resnet_e2e_20261103_v1/train_i3d_controls.py",
+    "source_sha256": "264f82e99123818ded85e232105ee6f5416742695771c7b22f86da3f9e87ae39",
+    "export_sha256": "256d9b2f3d69d953b7a32486d75ff9af8517e415ed96ef79d60f64288b1af0ec",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_available_20261029_v1/models.py",
+    "source_sha256": "9a332c991d168bdd4d1478470352bee4133b06e62047dd1acb3db323aa89a90e",
+    "export_sha256": "439b4b286e6d24cbccf3e83bdde1a76129cbe4f3b6f66e634073a183b28233d3",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_available_20261029_v1/scope.py",
+    "source_sha256": "895c13ef5e894d1b1a6a5a5bbf32a7f776c70f20ea370cc4fcb89508250bfaf1",
+    "export_sha256": "f1b8d16046cb704f2f7aa2205bf87677d46c7b0fd9aa801f36418cbcf7e5ac09",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_available_20261029_v1/train_heads.py",
+    "source_sha256": "1ebaa494fef094069aafdbb0d9a5b1c8dbb6e8f94f26aade9ea4a72d103d6c86",
+    "export_sha256": "1ebaa494fef094069aafdbb0d9a5b1c8dbb6e8f94f26aade9ea4a72d103d6c86",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_available_20261029_v1/train_i3d_controls.py",
+    "source_sha256": "264f82e99123818ded85e232105ee6f5416742695771c7b22f86da3f9e87ae39",
+    "export_sha256": "256d9b2f3d69d953b7a32486d75ff9af8517e415ed96ef79d60f64288b1af0ec",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_native_e2e_20261102_v1/adapter_model.py",
+    "source_sha256": "1d954516d86bab7810fe68f823b2181be71d8116d9a111dd160ea229262b8619",
+    "export_sha256": "1660c0742e739e8d6bf39d2ef9b01078dc2094749a091377e45b22600f0170b6",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_native_e2e_20261102_v1/common.py",
+    "source_sha256": "f97fc5f9fc7e1a500b367d4a75321b37e4fc809a0dfb4b215e31284c4565d7c7",
+    "export_sha256": "967af58439246b89fd6694cdd027ec7dc24916b44da954ef57529d785c4a0c3a",
+    "redacted": true
+  },
+  {
+    "file": "reference/experiments/daadx_native_video_20261102_v1/native_heads.py",
+    "source_sha256": "8b45a65bc505eb43e8d7a26074cfca52d52f3df379bf18f492e945df9228b736",
+    "export_sha256": "8b45a65bc505eb43e8d7a26074cfca52d52f3df379bf18f492e945df9228b736",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_native_video_20261102_v1/native_video.py",
+    "source_sha256": "5573e0d1ca85b290ba742f5a84c5bbe0188fe124f14a511e40f2c9d2b3671baf",
+    "export_sha256": "81fd8bc8389cb639936bcdff9d882572b8183ef883dd3c8b2ee876fcdbd91a08",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_official_20261028/vlm_encoder.py",
+    "source_sha256": "fea993d47269d4582bcb67e5eda61466db3caa4804776b826ee253eadf5275c8",
+    "export_sha256": "fea993d47269d4582bcb67e5eda61466db3caa4804776b826ee253eadf5275c8",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_native_distributed_20261102_v1/train_ddp.py",
+    "source_sha256": "8ff2a8841f159df60c3ed7c9c9e68e2fa4b28e5945b150def83bc552c81f2ce2",
+    "export_sha256": "569e8b84dc119afcbb09e21db496867071cc17fd3296648df15eeee08b02ac0b",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_native_distributed_20261102_v1/schedule.py",
+    "source_sha256": "e2c239de2cbb4d005703d4752f4b69feaa5988a8192a6d1b96baf8b15efac841",
+    "export_sha256": "e2c239de2cbb4d005703d4752f4b69feaa5988a8192a6d1b96baf8b15efac841",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_20261103_v1/motion_head.py",
+    "source_sha256": "264108c5015462f02bcab00666f432d40fab23407a7a8957fd74c8fb9ff3c37a",
+    "export_sha256": "264108c5015462f02bcab00666f432d40fab23407a7a8957fd74c8fb9ff3c37a",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_20261103_v1/raw_model.py",
+    "source_sha256": "4d7c6a8e3d166e5f1c718f5f21d3d9969748b9a10f9eaf6507f19c8b9095a858",
+    "export_sha256": "4d7c6a8e3d166e5f1c718f5f21d3d9969748b9a10f9eaf6507f19c8b9095a858",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_20261103_v1/common.py",
+    "source_sha256": "f97fc5f9fc7e1a500b367d4a75321b37e4fc809a0dfb4b215e31284c4565d7c7",
+    "export_sha256": "967af58439246b89fd6694cdd027ec7dc24916b44da954ef57529d785c4a0c3a",
+    "redacted": true
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_20261103_v1/warm.py",
+    "source_sha256": "6bd7372b99021b8ac299952c69498aaa20d73622c9e8d3739dff2e51d4db4305",
+    "export_sha256": "a029d55c047fe8e302ccdad5ee8c3d6391072ace5dacc0cb02239aa76732dc30",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_distributed_20261103_v1/motion_head.py",
+    "source_sha256": "264108c5015462f02bcab00666f432d40fab23407a7a8957fd74c8fb9ff3c37a",
+    "export_sha256": "264108c5015462f02bcab00666f432d40fab23407a7a8957fd74c8fb9ff3c37a",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_distributed_20261103_v1/raw_model.py",
+    "source_sha256": "4d7c6a8e3d166e5f1c718f5f21d3d9969748b9a10f9eaf6507f19c8b9095a858",
+    "export_sha256": "4d7c6a8e3d166e5f1c718f5f21d3d9969748b9a10f9eaf6507f19c8b9095a858",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_distributed_20261103_v1/common.py",
+    "source_sha256": "f97fc5f9fc7e1a500b367d4a75321b37e4fc809a0dfb4b215e31284c4565d7c7",
+    "export_sha256": "967af58439246b89fd6694cdd027ec7dc24916b44da954ef57529d785c4a0c3a",
+    "redacted": true
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_distributed_20261103_v1/reader.py",
+    "source_sha256": "793fae08d9faa93d0db7c47bd3e82f3a19f7bd2b70eba9c3cf482a54938a6d8a",
+    "export_sha256": "793fae08d9faa93d0db7c47bd3e82f3a19f7bd2b70eba9c3cf482a54938a6d8a",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_distributed_20261103_v1/schedule.py",
+    "source_sha256": "e2c239de2cbb4d005703d4752f4b69feaa5988a8192a6d1b96baf8b15efac841",
+    "export_sha256": "e2c239de2cbb4d005703d4752f4b69feaa5988a8192a6d1b96baf8b15efac841",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_distributed_20261103_v1/state.py",
+    "source_sha256": "d79f101340c14693ba1742606d79412670f9b1e53c16eb9b47fc7e41a1725e6d",
+    "export_sha256": "d79f101340c14693ba1742606d79412670f9b1e53c16eb9b47fc7e41a1725e6d",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_native_motion_distributed_20261103_v1/train_ddp.py",
+    "source_sha256": "79433ce60eda770781fc82a53188ab9139d92fcf9a06c092972797e34d229fbd",
+    "export_sha256": "79433ce60eda770781fc82a53188ab9139d92fcf9a06c092972797e34d229fbd",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_pro_half_test_20261109_v1/train.py",
+    "source_sha256": "195643a2b6be66897ea2de6b1f76ccad8c56d0d9f8f055185fe0b100e0a0e4fd",
+    "export_sha256": "f040c7cdc683f27ab8bd0e196be8500ca4016ea4a912738c6e4cb329e1e820e6",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/experiments/daadx_fullparam_20261109_v2/fullparam.py",
+    "source_sha256": "bf3fdd1aa49de7a94a9c1ea8c1cf55b585ff26b95fb675bbbd103f7ac9eeaa73",
+    "export_sha256": "bf3fdd1aa49de7a94a9c1ea8c1cf55b585ff26b95fb675bbbd103f7ac9eeaa73",
+    "redacted": false
+  },
+  {
+    "file": "reference/experiments/daadx_motion_trainonly_stop80_20261109_v1/train.py",
+    "source_sha256": "3b73724d7bd971aab7b8bf7071f89a628e600621e51e528783730af32804ade6",
+    "export_sha256": "3b73724d7bd971aab7b8bf7071f89a628e600621e51e528783730af32804ade6",
+    "redacted": false
+  },
+  {
+    "file": "reference/models/aide_cvwm.py",
+    "source_sha256": "501be25a40410d3059146314ff1a3679d56c7e8c75d2128c7fabe5282dadf2d9",
+    "export_sha256": "501be25a40410d3059146314ff1a3679d56c7e8c75d2128c7fabe5282dadf2d9",
+    "redacted": false
+  },
+  {
+    "file": "reference/models/cvwm.py",
+    "source_sha256": "3ce7df90e592fa50283f6e35d6ddfc0db01241154253d536334e0270d81f7873",
+    "export_sha256": "3ce7df90e592fa50283f6e35d6ddfc0db01241154253d536334e0270d81f7873",
+    "redacted": false
+  },
+  {
+    "file": "reference/models/qwen_cvwm.py",
+    "source_sha256": "d8652be2786a4c4813b6ddc1ed4692829d015ec2dd2e96bd6e7eecf124e75df0",
+    "export_sha256": "4dcf4f6b2990524fa2d94002917e740dd7b0ac4c0e02273cfb9390ac8bd64f46",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "reference/models/heads.py",
+    "source_sha256": "8238322a4e96bcff3eea9051fd774656b5f5e1acdf362d23f35b1fc5027d02cd",
+    "export_sha256": "8238322a4e96bcff3eea9051fd774656b5f5e1acdf362d23f35b1fc5027d02cd",
+    "redacted": false
+  },
+  {
+    "file": "reference/models/encoders.py",
+    "source_sha256": "0417ed9c964e62a2df078c241bedf0537bbf58a067455b6c2d8774d551962913",
+    "export_sha256": "0417ed9c964e62a2df078c241bedf0537bbf58a067455b6c2d8774d551962913",
+    "redacted": false
+  },
+  {
+    "file": "reference/utils/erv_vlm_contract.py",
+    "source_sha256": "d9e532a4fe59cfcb18967eaf59bc43cdae714a84198528c94ae93e47db23cf2d",
+    "export_sha256": "d9e532a4fe59cfcb18967eaf59bc43cdae714a84198528c94ae93e47db23cf2d",
+    "redacted": false
+  },
+  {
+    "file": "reference/utils/qwen_view_order.py",
+    "source_sha256": "1acefbea359cc6f80e4a980c92d29dfe20a4415334a58c71b2a895a3d64752a5",
+    "export_sha256": "1acefbea359cc6f80e4a980c92d29dfe20a4415334a58c71b2a895a3d64752a5",
+    "redacted": false
+  },
+  {
+    "file": "reference/train_unified.py",
+    "source_sha256": "e414e255fa5ea3b618e855da75a2324580ebf29c6078007b4ab94b01480f7800",
+    "export_sha256": "e414e255fa5ea3b618e855da75a2324580ebf29c6078007b4ab94b01480f7800",
+    "redacted": false
+  },
+  {
+    "file": "reference/infer_rich.py",
+    "source_sha256": "f0f6022bbae930ee1bee2a652167db45d281008c45ca9e1c962c32b2e32320a8",
+    "export_sha256": "f0f6022bbae930ee1bee2a652167db45d281008c45ca9e1c962c32b2e32320a8",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/__init__.py",
+    "source_sha256": "b6233bec68c5090389f751619eda86722af0263c5326de69f69424f140d8d5c9",
+    "export_sha256": "b6233bec68c5090389f751619eda86722af0263c5326de69f69424f140d8d5c9",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/bootstrap.py",
+    "source_sha256": "8a7fddc5d970f8e55d35273c1177bca46af14f7d2eec205f57780894129bd2ea",
+    "export_sha256": "8a7fddc5d970f8e55d35273c1177bca46af14f7d2eec205f57780894129bd2ea",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/cli/__init__.py",
+    "source_sha256": "b673ff12d9a09ec75b7e7d6016e88e27759bfae09ed75588c2f99b558259eeb8",
+    "export_sha256": "b673ff12d9a09ec75b7e7d6016e88e27759bfae09ed75588c2f99b558259eeb8",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/cli/audit_predictions.py",
+    "source_sha256": "dc1554242c1eb53b56d9aa836eaac3ffaad607578f8ecf5e46becbf37952e5d8",
+    "export_sha256": "dc1554242c1eb53b56d9aa836eaac3ffaad607578f8ecf5e46becbf37952e5d8",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/cli/evaluate_counterfactuals.py",
+    "source_sha256": "fb4b965dc81b088b13340c105ff6de6af65a5849bc8b4b069f4dc44b8f5b6f2e",
+    "export_sha256": "fb4b965dc81b088b13340c105ff6de6af65a5849bc8b4b069f4dc44b8f5b6f2e",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/cli/evaluate_predictions.py",
+    "source_sha256": "e6c0d78819dae81473c160f68ba4d478193b9c08a0acee4325a379d1d159845a",
+    "export_sha256": "e6c0d78819dae81473c160f68ba4d478193b9c08a0acee4325a379d1d159845a",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/cli/evaluate_response_fidelity.py",
+    "source_sha256": "1dd841d06fe76bbcb175df62870ba1d4434bb8113128bfc51b901dcc65244c47",
+    "export_sha256": "1dd841d06fe76bbcb175df62870ba1d4434bb8113128bfc51b901dcc65244c47",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/cli/evaluate_temporal.py",
+    "source_sha256": "fc244ab83a52faa5183b5fefda4abe3e0d68e6c2e63cb4beede2e2ef3cfa2a2e",
+    "export_sha256": "fc244ab83a52faa5183b5fefda4abe3e0d68e6c2e63cb4beede2e2ef3cfa2a2e",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/cli/paired_bootstrap.py",
+    "source_sha256": "36767446a03a550e3b03f0762a0ced1d873d7d7e2b58cec07dd058d9def3f6b2",
+    "export_sha256": "36767446a03a550e3b03f0762a0ced1d873d7d7e2b58cec07dd058d9def3f6b2",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/cli/plot_risk_timeline.py",
+    "source_sha256": "629faeb96929cc2c1314a6dc6765f6b6d382261f482124be11a03fb928e0e906",
+    "export_sha256": "629faeb96929cc2c1314a6dc6765f6b6d382261f482124be11a03fb928e0e906",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/counterfactual.py",
+    "source_sha256": "9b4814aab8ed91c80ab3ebd2a8d1ab259112bacc4229db7452d9a7783dc6a877",
+    "export_sha256": "9b4814aab8ed91c80ab3ebd2a8d1ab259112bacc4229db7452d9a7783dc6a877",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/io.py",
+    "source_sha256": "ffb4ad71ef2a2215caaa233ebea7e97728344135d482576a5e95015438f9edc2",
+    "export_sha256": "ffb4ad71ef2a2215caaa233ebea7e97728344135d482576a5e95015438f9edc2",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/metrics.py",
+    "source_sha256": "0581d6421b276d4dbb423b825e7dbf5d07b53e065388958dd35da6053f95477a",
+    "export_sha256": "0581d6421b276d4dbb423b825e7dbf5d07b53e065388958dd35da6053f95477a",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/plotting.py",
+    "source_sha256": "92e452c579540f9a1b57404a1f7b0e9f39f04638b9b0a1d6b6b8e800250f266e",
+    "export_sha256": "92e452c579540f9a1b57404a1f7b0e9f39f04638b9b0a1d6b6b8e800250f266e",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/response_fidelity.py",
+    "source_sha256": "4688054b578ecd191396ac1ffee65a36b24c0f9472b3cc3d49d5b4b799853069",
+    "export_sha256": "4688054b578ecd191396ac1ffee65a36b24c0f9472b3cc3d49d5b4b799853069",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/cora_eval/temporal.py",
+    "source_sha256": "1178a64ab3738b303b6c0414a9f29e8b09f2e56dd1fb2dfcd8ad20a496b3c751",
+    "export_sha256": "1178a64ab3738b303b6c0414a9f29e8b09f2e56dd1fb2dfcd8ad20a496b3c751",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/pyproject.toml",
+    "source_sha256": "67b6e02f0b8d4bb3404af2975c8c3af26cdabe039cf993972f12f8e63d95062f",
+    "export_sha256": "67b6e02f0b8d4bb3404af2975c8c3af26cdabe039cf993972f12f8e63d95062f",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/tests/test_counterfactual_response.py",
+    "source_sha256": "d9eba3c8a4be598c974fa1c2d57f6a1ecff40bcc7d312b8eea567626b124c766",
+    "export_sha256": "d9eba3c8a4be598c974fa1c2d57f6a1ecff40bcc7d312b8eea567626b124c766",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/tests/test_metrics.py",
+    "source_sha256": "4438514f770c413354b770d0947414e20f95700b7521ae9b9e6e607f4660a7e5",
+    "export_sha256": "4438514f770c413354b770d0947414e20f95700b7521ae9b9e6e607f4660a7e5",
+    "redacted": false
+  },
+  {
+    "file": "cora_evaluation_tools/tests/test_temporal.py",
+    "source_sha256": "97cfadbc023d1ef81a9b5efd9d5cdee892362eeeaa7db2ef89f4264973a8e662",
+    "export_sha256": "97cfadbc023d1ef81a9b5efd9d5cdee892362eeeaa7db2ef89f4264973a8e662",
+    "redacted": false
+  },
+  {
+    "file": "cora/temporal.py",
+    "source_sha256": "9a332c991d168bdd4d1478470352bee4133b06e62047dd1acb3db323aa89a90e",
+    "export_sha256": "439b4b286e6d24cbccf3e83bdde1a76129cbe4f3b6f66e634073a183b28233d3",
+    "redacted": false,
+    "description_edited": true
+  },
+  {
+    "file": "cora/native_heads.py",
+    "source_sha256": "8b45a65bc505eb43e8d7a26074cfca52d52f3df379bf18f492e945df9228b736",
+    "export_sha256": "8b45a65bc505eb43e8d7a26074cfca52d52f3df379bf18f492e945df9228b736",
+    "redacted": false
+  },
+  {
+    "file": "cora/aide.py",
+    "source_sha256": "501be25a40410d3059146314ff1a3679d56c7e8c75d2128c7fabe5282dadf2d9",
+    "export_sha256": "501be25a40410d3059146314ff1a3679d56c7e8c75d2128c7fabe5282dadf2d9",
+    "redacted": false
+  }
+]
